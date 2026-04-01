@@ -1,0 +1,4 @@
+.partner-card{background:#fff;border-radius:8px;padding:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,0.04)}
+.partner-card__logo{color:#333;font-weight:700;display:flex;align-items:center;justify-content:center}
+.partner-card__logo img{max-width:140px;max-height:48px;height:auto;display:block}
+.partner-card__logo--text{padding:6px 12px;color:#666}

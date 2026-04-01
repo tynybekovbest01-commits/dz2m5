@@ -1,0 +1,27 @@
+.site-footer{background:#111;color:#fff;padding:28px 16px}
+.site-footer__top{display:flex;gap:24px;max-width:1100px;margin:0 auto 14px}
+.site-footer__col{flex:1}
+.site-footer__col h4{margin:0 0 8px}
+.site-footer__col p, .site-footer__col ul{margin:0;color:#ccc}
+.site-footer__col ul{padding-left:18px}
+.site-footer__bottom{display:flex;justify-content:space-between;max-width:1100px;margin:0 auto;color:#999;font-size:14px}
+@media (max-width:720px){.site-footer__top{flex-direction:column}.site-footer__bottom{flex-direction:column;gap:8px}}
+
+.site-footer__promo{background:#f7f7f7;padding:48px 16px}
+.promo-inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:24px}
+.promo-text{flex:1}
+.promo-text h3{margin:0 0 8px;font-size:26px;color:#444}
+.promo-text p{color:#777;margin:0 0 16px}
+.promo-btn{background:transparent;border:2px solid #7a6ef8;color:#7a6ef8;padding:10px 18px;border-radius:6px;cursor:pointer}
+.promo-media img{max-width:320px;width:100%;display:block}
+
+@media (max-width:720px){.promo-inner{flex-direction:column}.promo-media img{max-width:260px}}
+
+.footer-dark{background:#45505a;color:#fff}
+.footer-dark__inner{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:14px 16px}
+.footer-logo img{height:20px}
+.footer-socials{display:flex;gap:12px}
+.social-icon{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;background:transparent;border:1px solid rgba(255,255,255,0.12);border-radius:4px;color:#fff;text-decoration:none}
+
+.footer-small{background:#e9e9ea;color:#666;text-align:center;padding:8px 0;font-size:12px}
+.footer-small .container{max-width:1100px;margin:0 auto}
